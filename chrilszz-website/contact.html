@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — CHRLSZ Clothing</title>
+  <meta name="description" content="Een vraag over je bestelling, een maatadvies of iets met een retour? Stuur een bericht naar CHRLSZ Clothing.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23111111'/><text x='16' y='23' font-family='Arial' font-size='17' font-weight='bold' fill='%23c8f751' text-anchor='middle'>C</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Naar de inhoud</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Menu openen of sluiten">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">C</span>
+        <span class="logo-text">CHRLSZ<span>Clothing</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hoofdnavigatie">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#collectie">Shop</a></li>
+          <li><a href="index.html#over-ons">Over ons</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="index.html#collectie" aria-label="Zoeken">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        </a>
+        <a class="cart" href="index.html#uitgelicht">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.2 11H7.2L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-label">Winkelmand</span>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Kruimelpad">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <h1>Contact</h1>
+        <p class="lead">Een vraag over je bestelling, een maatadvies of iets met een retour? Stuur een bericht, we reageren binnen één werkdag.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- FORMULIER -->
+        <div class="contact-form-wrap">
+          <h2>Stuur een bericht</h2>
+
+          <form class="contact-form" action="mailto:info@chrlszclothing.nl" method="post" enctype="text/plain">
+            <div class="form-grid">
+              <div class="field">
+                <label for="naam">Naam <span class="req" aria-hidden="true">*</span></label>
+                <input id="naam" name="naam" type="text" autocomplete="name" placeholder="Jouw volledige naam" required>
+              </div>
+
+              <div class="field">
+                <label for="email">E-mailadres <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl" required>
+              </div>
+
+              <div class="field field-full">
+                <label for="onderwerp">Onderwerp <span class="req" aria-hidden="true">*</span></label>
+                <div class="select-wrap">
+                  <select id="onderwerp" name="onderwerp" required>
+                    <option value="" selected disabled>Kies een onderwerp</option>
+                    <option value="bestelling">Vraag over mijn bestelling</option>
+                    <option value="retour">Retour of ruiling</option>
+                    <option value="maat">Maatadvies</option>
+                    <option value="samenwerking">Samenwerking</option>
+                    <option value="anders">Iets anders</option>
+                  </select>
+                  <span class="select-caret" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+                  </span>
+                </div>
+              </div>
+
+              <div class="field field-full">
+                <label for="bericht">Bericht <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="bericht" name="bericht" rows="6" placeholder="Waar kunnen we je mee helpen?" required></textarea>
+              </div>
+            </div>
+
+            <div class="form-check">
+              <input id="nieuwsbrief" name="nieuwsbrief" type="checkbox" value="ja">
+              <label for="nieuwsbrief">Houd me op de hoogte van nieuwe drops en restocks.</label>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Verstuur bericht</button>
+              <p class="form-note"><span aria-hidden="true">*</span> Verplichte velden</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- CONTACTGEGEVENS -->
+        <aside class="contact-info">
+          <h2>Contactgegevens</h2>
+
+          <dl class="info-list">
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:info@chrlszclothing.nl">info@chrlszclothing.nl</a></dd>
+            </div>
+            <div>
+              <dt>Telefoon</dt>
+              <dd><a href="tel:+31612345678">+31 6 12 34 56 78</a></dd>
+            </div>
+            <div>
+              <dt>Openingstijden</dt>
+              <dd>Maandag t/m vrijdag<br>09:00 – 17:00</dd>
+            </div>
+            <div>
+              <dt>Adres</dt>
+              <dd>Wibautstraat 131<br>1091 GL Amsterdam</dd>
+            </div>
+          </dl>
+
+          <div class="map" role="img" aria-label="Kaart van de Wibautstraat 131 in Amsterdam">
+            <span class="map-pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <span class="map-label">Wibautstraat 131, Amsterdam</span>
+          </div>
+
+          <ul class="socials socials-inline">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Pinterest</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-light" href="index.html">
+          <span class="logo-mark" aria-hidden="true">C</span>
+          <span class="logo-text">CHRLSZ<span>Clothing</span></span>
+        </a>
+        <p>Sportkleding ontworpen in Amsterdam. Voor iedereen die blijft bewegen, binnen en buiten de gym.</p>
+        <p class="footer-address">Wibautstraat 131<br>1091 GL Amsterdam</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Klantenservice">
+        <h3>Klantenservice</h3>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Verzending en levering</a></li>
+          <li><a href="#">Retourneren</a></li>
+          <li><a href="#">Maatgids</a></li>
+          <li><a href="#">Veelgestelde vragen</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:info@chrlszclothing.nl">info@chrlszclothing.nl</a></li>
+          <li><a href="tel:+31612345678">+31 6 12 34 56 78</a></li>
+          <li>Ma – vr, 09:00 – 17:00</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Volg ons</h3>
+        <ul class="socials">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">Pinterest</a></li>
+        </ul>
+        <ul class="payments" aria-label="Betaalmethoden">
+          <li>iDEAL</li>
+          <li>Visa</li>
+          <li>Mastercard</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 CHRLSZ Clothing</p>
+      <ul>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Voorwaarden</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
